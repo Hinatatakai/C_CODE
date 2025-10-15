@@ -1,0 +1,8 @@
+# 忽略Visual Studio的调试和编译生成文件
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+*.exe
+*.pdb
+*.ilk
